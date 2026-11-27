@@ -1,0 +1,269 @@
+
+
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    color: #222;
+}
+
+/* ENCABEZADO */
+header {
+    background: linear-gradient(135deg, #111, #8b0000);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+    border-bottom: 5px solid #d4af37;
+}
+
+header h1 {
+    font-size: 45px;
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+    margin: 8px;
+}
+
+/* MENÚ DE NAVEGACIÓN */
+nav {
+    background-color: #171717;
+    text-align: center;
+    padding: 18px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #b30000;
+    color: #fff;
+    border-radius: 5px;
+}
+
+/* CONTENIDO PRINCIPAL */
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+section {
+    padding: 35px;
+    margin-top: 25px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+section h2 {
+    color: #a00000;
+    margin-bottom: 25px;
+    text-align: center;
+    font-size: 30px;
+    text-transform: uppercase;
+}
+
+section p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* IMAGEN PRINCIPAL */
+.bienvenida {
+    text-align: center;
+}
+
+.bienvenida h2 {
+    font-size: 32px;
+}
+
+.bienvenida img {
+    width: 85%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-top: 20px;
+    border: 4px solid #d4af37;
+}
+
+/* TARJETAS DE PRODUCTOS */
+.contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.tarjeta {
+    background-color: #f4f4f4;
+    width: 30%;
+    min-width: 230px;
+    padding: 18px;
+    text-align: center;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    transition: 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.tarjeta h3 {
+    color: #a00000;
+    margin: 15px 0;
+    font-size: 21px;
+}
+
+.tarjeta p {
+    font-size: 15px;
+}
+
+/* EQUIPAMIENTO */
+.paquetes {
+    text-align: center;
+    background-color: #222;
+    color: white;
+}
+
+.paquetes h2 {
+    color: #d4af37;
+}
+
+.paquetes h3 {
+    color: #ff4444;
+    margin-top: 25px;
+    font-size: 21px;
+}
+
+.paquetes p {
+    color: #eeeeee;
+}
+
+/* OFERTAS */
+#ofertas {
+    background: linear-gradient(135deg, #8b0000, #222);
+    color: white;
+    text-align: center;
+}
+
+#ofertas h2 {
+    color: #ffd700;
+}
+
+#ofertas h3 {
+    color: white;
+    font-size: 27px;
+    margin-top: 20px;
+}
+
+/* CONTACTO */
+#contacto {
+    text-align: center;
+}
+
+#contacto p {
+    font-size: 17px;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 35px;
+    margin-top: 35px;
+    border-top: 5px solid #d4af37;
+}
+
+footer p {
+    margin: 12px;
+}
+
+.redes a {
+    color: #ffd700;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+.redes a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+footer hr {
+    margin: 20px 0;
+    border: 1px solid #555;
+}
+
+/* ADAPTACIÓN PARA CELULARES */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav {
+        position: static;
+    }
+
+    nav a {
+        display: block;
+        padding: 12px;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    .bienvenida img {
+        width: 100%;
+        height: 230px;
+    }
+
+    .tarjeta {
+        width: 100%;
+    }
+
+    section h2 {
+        font-size: 24px;
+    }
+
+    footer {
+        padding: 25px 10px;
+    }
+}
