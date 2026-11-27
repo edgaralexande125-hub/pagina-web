@@ -1,0 +1,349 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NO BOXING NO LIFE | Tienda de Boxeo</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+}
+
+header {
+    background: #080808;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #d71920;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #e31b23;
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+nav button {
+    background: none;
+    border: none;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+nav button:hover {
+    color: #ed1c24;
+}
+
+section {
+    display: none;
+    padding: 45px 8%;
+    min-height: 80vh;
+}
+
+section.active {
+    display: block;
+}
+
+.inicio {
+    background: linear-gradient(#0009,#000b),
+    url('https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?w=1400');
+    background-size: cover;
+    background-position: center;
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.inicio h1 {
+    font-size: 55px;
+    max-width: 650px;
+}
+
+.inicio h1 span {
+    color: #ed1c24;
+}
+
+.inicio p {
+    margin: 20px 0;
+    font-size: 18px;
+}
+
+.boton {
+    background: #e31b23;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    cursor: pointer;
+    font-weight: bold;
+    width: fit-content;
+}
+
+.boton:hover {
+    background: #a90008;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+    border-left: 5px solid #e31b23;
+    padding-left: 12px;
+}
+
+.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 25px;
+}
+
+.producto {
+    background: #202020;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+.producto:hover {
+    transform: translateY(-5px);
+}
+
+.producto img {
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+    background: #fff;
+    border-radius: 5px;
+}
+
+.producto h3 {
+    margin: 15px 0 8px;
+}
+
+.precio {
+    color: #ed1c24;
+    font-size: 21px;
+    font-weight: bold;
+    margin: 12px;
+}
+
+.producto button {
+    width: 100%;
+}
+
+.info {
+    background: #202020;
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+.contacto {
+    line-height: 2.3;
+}
+
+footer {
+    background: #050505;
+    text-align: center;
+    padding: 25px;
+    border-top: 2px solid #e31b23;
+    color: #aaa;
+}
+
+@media(max-width:700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .inicio h1 {
+        font-size: 38px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">NO BOXING <span>NO LIFE</span></div>
+
+    <nav>
+        <button onclick="mostrar('inicio')">INICIO</button>
+        <button onclick="mostrar('guantes')">GUANTES</button>
+        <button onclick="mostrar('ropa')">ROPA</button>
+        <button onclick="mostrar('accesorios')">ACCESORIOS</button>
+        <button onclick="mostrar('nosotros')">NOSOTROS</button>
+        <button onclick="mostrar('contacto')">CONTACTO</button>
+    </nav>
+</header>
+
+<!-- INICIO -->
+<section id="inicio" class="inicio active">
+    <h1>NO BOXING <span>NO LIFE</span></h1>
+    <p>El boxeo no es solamente un deporte, es una forma de vida.</p>
+    <button class="boton" onclick="mostrar('guantes')">
+        EXPLORAR PRODUCTOS
+    </button>
+</section>
+
+<!-- GUANTES -->
+<section id="guantes">
+    <h2>GUANTES DE BOXEO</h2>
+    <div class="productos">
+
+        <div class="producto">
+            <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTUGhVT16LkuKsxR4_4ZzYaU5cd9v6LfvuAnyj0pzYAFP3CEAgAkCgSlp0Oj8hcjRkeR13dMGiK9oyQWfXCvB5rNQTR0d2dimHQSWEDqnxPBDv7dE6Jr57s">
+            <h3>Guantes Profesionales</h3>
+            <p>Protección y comodidad para entrenar.</p>
+            <div class="precio">$1,299 MXN</div>
+            <button class="boton" onclick="comprar('Guantes Profesionales')">Comprar</button>
+        </div>
+
+        <div class="producto">
+            <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRCWyRqGtOLxmrytqdA7FUEzLjb1OOT1CUxjwMZ9kzdIydrLYO686-ndWEPtCoFNjd0Gt-H6yKVQB5kF0kaHjMt9Jaavq5kf9wPmsC_jG95Y1BC0MGS8r_A">
+            <h3>Guantes de Entrenamiento</h3>
+            <p>Ideales para practicar diariamente.</p>
+            <div class="precio">$899 MXN</div>
+            <button class="boton" onclick="comprar('Guantes de Entrenamiento')">Comprar</button>
+        </div>
+
+        <div class="producto">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwr3mtBJyruUSGXf22xqTJr-hgD8snf1P1DNujCQpsrA&s">
+            <h3>Guantes de Competición</h3>
+            <p>Diseñados para el rendimiento.</p>
+            <div class="precio">$1,599 MXN</div>
+            <button class="boton" onclick="comprar('Guantes de Competición')">Comprar</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- ROPA -->
+<section id="ropa">
+    <h2>ROPA DE BOXEO</h2>
+    <div class="productos">
+
+        <div class="producto">
+            <img src="https://capitalmma.com.mx/cdn/shop/files/IMG-8504.jpg?v=1756156885">
+            <h3>Camiseta Deportiva</h3>
+            <p>Comodidad para tus entrenamientos.</p>
+            <div class="precio">$499 MXN</div>
+            <button class="boton" onclick="comprar('Camiseta Deportiva')">Comprar</button>
+        </div>
+
+        <div class="producto">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQidLezrdcxtVBbmn2tqiwPuvk4OWL0hQDXrF8G5Z3-tg&s=10">
+            <h3>Short de Boxeo</h3>
+            <p>Libertad de movimiento.</p>
+            <div class="precio">$699 MXN</div>
+            <button class="boton" onclick="comprar('Short de Boxeo')">Comprar</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- ACCESORIOS -->
+<section id="accesorios">
+    <h2>ACCESORIOS</h2>
+    <div class="productos">
+
+        <div class="producto">
+            <img src="data:image/webp;base64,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">
+            <h3>Vendas de Boxeo</h3>
+            <p>Protección para tus manos.</p>
+            <div class="precio">$199 MXN</div>
+            <button class="boton" onclick="comprar('Vendas de Boxeo')">Comprar</button>
+        </div>
+
+        <div class="producto">
+            <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR8MPc-As2SHWFOOaz3gFNkPE4NopEHTFnx23K1gXxtotCFJtxZeU9I1LBbbDjNZLrVV7_NfwDt6VmDmGfJAT1QL1s0GS26-MrQPFSyIHAbeGlGhidIy8ha">
+            <h3>Equipo de Entrenamiento</h3>
+            <p>Complementa tu preparación.</p>
+            <div class="precio">$799 MXN</div>
+            <button class="boton" onclick="comprar('Equipo de Entrenamiento')">Comprar</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- NOSOTROS -->
+<section id="nosotros">
+    <h2>¿QUIÉNES SOMOS?</h2>
+    <div class="info">
+        <h3>NO BOXING NO LIFE</h3>
+        <p>
+        Somos una tienda especializada en artículos de boxeo y
+        entrenamiento deportivo. Nuestro objetivo es ofrecer productos
+        de calidad para principiantes, aficionados y boxeadores
+        profesionales.
+        </p>
+        <br>
+        <h3>Nuestra misión</h3>
+        <p>
+        Proporcionar equipo deportivo que ayude a los atletas a mejorar
+        su rendimiento, seguridad y confianza dentro del ring.
+        </p>
+        <br>
+        <h3>Nuestro lema</h3>
+        <p>DISCIPLINA, ESFUERZO Y PASIÓN POR EL BOXEO.</p>
+    </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+    <h2>CONTÁCTANOS</h2>
+    <div class="info contacto">
+        <p><strong>Tienda:</strong> NO BOXING NO LIFE</p>
+        <p><strong>Correo:</strong> contacto@noboxingnolife.com</p>
+        <p><strong>Teléfono:</strong> 311 000 0000</p>
+        <p><strong>Horario:</strong> Lunes a sábado, 9:00 AM - 7:00 PM</p>
+        <p><strong>Dirección:</strong> Tepic, Nayarit, México</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 NO BOXING NO LIFE | TODOS LOS DERECHOS RESERVADOS</p>
+    <p>EL BOXEO ES NUESTRA PASIÓN</p>
+</footer>
+
+<script>
+function mostrar(id) {
+    document.querySelectorAll('section').forEach(seccion => {
+        seccion.classList.remove('active');
+    });
+
+    document.getElementById(id).classList.add('active');
+    window.scrollTo(0,0);
+}
+
+function comprar(producto) {
+    alert("Seleccionaste: " + producto +
+    "\nGracias por visitar NO BOXING NO LIFE.");
+}
+</script>
+
+</body>
+</html>
